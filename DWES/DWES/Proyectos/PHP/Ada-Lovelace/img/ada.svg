@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="240" viewBox="0 0 420 240">
+<rect width="420" height="240" rx="12" fill="#f4ecdf"/>
+<text x="210" y="100" font-family="Georgia,serif" font-size="38" text-anchor="middle" fill="#4a2f23">Ada Lovelace</text>
+<text x="210" y="140" font-family="Georgia,serif" font-size="22" text-anchor="middle" fill="#4a2f23">1815 – 1852</text>
+<path d="M90 165 H330" stroke="#9b6b4f" stroke-width="3"/>
+<text x="210" y="196" font-family="Georgia,serif" font-size="16" text-anchor="middle" fill="#4a2f23">Matemática · Londres</text>
+</svg>
